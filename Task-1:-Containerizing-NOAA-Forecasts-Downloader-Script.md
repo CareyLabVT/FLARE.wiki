@@ -7,6 +7,6 @@
   - If you don't have access to push to the remote repos, create your personal repositories on your GitHub account and use them instead.
   - Feel free to modify the scripts and improve them.
 
-1- Containerize it! (v.1.0): Suppose the local repos and scripts are all in a single container.
+1- Containerize it! (v.1.0): Suppose the local repositories and scripts are all in a single container.
 
-2- Containerize it! (v1.1): Suppose the local repos are in a separate volume outside the container.
+2- Containerize it! (v1.1): Suppose the local repositories are in a separate volume outside the container.
