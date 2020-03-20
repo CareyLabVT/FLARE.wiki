@@ -1,6 +1,6 @@
 # Description
 
-This is a sample container which reads a configuration file and public SSH key from the host and pushes an update to the repository/branch specified in the config file.
+This is a sample container that reads a configuration file and public SSH key from the host and pushes an update to the repository/branch specified in the config file.
 
 # Run `flare-push-test` Container
 
@@ -48,3 +48,7 @@ https://github.com/CareyLabVT/FLARE-containers/tree/flare-push-test
 https://github.com/CareyLabVT/FLARE-containers/tree/test1
 
 https://github.com/CareyLabVT/FLARE-containers/tree/test2
+
+# Docker Hub Page
+
+https://hub.docker.com/r/flareforecast/flare-push-test
