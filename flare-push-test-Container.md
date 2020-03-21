@@ -6,22 +6,16 @@ This is a sample container that reads a configuration file and public SSH key fr
 
 Run the following steps in a terminal:
 
-**Step 0:** Pull the image from Docker Hub:
-
-```bash
-docker pull flareforecast/flare-push-test:firsttry
-```
-
 **Step 1:** Run the `flare-install.sh` script to copy the required files into `/opt/flare` directory:
 
 ```bash
-source <(curl -s https://raw.githubusercontent.com/careylabvt/flare-containers/flare-push-test/flare-install.sh)
+source <(curl -s https://raw.githubusercontent.com/CareyLabVT/FLARE-containers/flare-push-test/flare-install.sh)
 ```
 
 **Step 2:** Change the flare-config.yml file and update your GitHub user-name and user-email and any other settings you want:
 
 ```bash
-vi /opt/flare/flare-config.yml
+vi /opt/flare/shared/flare-config.yml
 ```
 
 **Step 3:** Run the `flare-host.sh` script:
