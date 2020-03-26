@@ -21,10 +21,26 @@ flare-external-driver-interface-noaa:
 flare-git-server:
   git:
     local:
-      server              : 127.0.0.1
-      repository          : CareyLabVT/SCCData.git
+      network:
+        forwarded-ports   :                 # if the list is not empty, container forwarded from host
+          - 22
+          - 80
+          - 443
+        ip-address        : 172.16.1.10     # the address server will listen to; could be host (if forwarded)
+        hostname          : hostname.domain
+      repository          : root/FLAREdata.git
       branch              : master
-      user                : vahid-dan
+      user:
+        name              : Administrator         # this is the default from gitlab
+        email             : admin@hostname.domain
+        password:         # if it's required, we can configure by computing hash of a private key
+          hash-method     : md5 
+          hash-source     : /root/.ssh/id_rsa
+        public-ssh-key    : /root/.ssh/id_rsa.pub
+      mounted-volumes:
+        data              : /root/gitlab/data   # mounts into /var/opt/gitlab
+        config            : /root/gitlab/config # mounts into /etc/gitlab
+        logs              : /root/gitlab/logs   # mounts into /var/logs/gitlab
 
 flare-git-push:
   git:
